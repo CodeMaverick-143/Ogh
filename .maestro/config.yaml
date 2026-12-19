@@ -1,0 +1,11 @@
+flows:
+  - "flows/*.yaml"
+testOutputDir: build/reports/maestro
+executionOrder:
+  continueOnFailure: false
+  flowsOrder:
+    - app-navigation
+    - destination-crud
+    - scene-management
+    - youtube-authorization-page
+    - twitch-authorization-page
